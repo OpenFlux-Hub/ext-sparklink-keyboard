@@ -1,0 +1,35 @@
+{
+  "name": "@openflux/ext-sparklink-keyboard",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "OpenFlux SDK v1 flagship device extension (1st package) for SparkLink PlayJoy magnetic-axis keyboards.",
+  "license": "MIT",
+  "author": "Estrella Kuta <estrellakuta@users.noreply.github.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OpenFlux-Hub/ext-sparklink-keyboard.git"
+  },
+  "main": "./src/index.js",
+  "files": [
+    "manifest.json",
+    "src",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "react": ">=19.0.0",
+    "lucide-react": ">=1.0.0",
+    "@openflux/ui-kit": "^1.0.0"
+  },
+  "keywords": [
+    "openflux",
+    "openflux-extension",
+    "sdk-v1",
+    "device",
+    "sparklink-keyboard"
+  ],
+  "scripts": {
+    "verify": "echo \"Run via OpenFlux host: node source/tools/verify-ext.mjs <this-repo>\"",
+    "pack": "echo \"Run via OpenFlux host: node source/tools/build-afext.mjs <this-repo>\""
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "sparklink-keyboard",
+  "type": "device",
+  "name": "星闪悦动磁轴键盘驱动",
+  "vendor": "sparklink",
+  "category": "keyboard",
+  "version": "1.0.0",
+  "sdkApiVersion": 1,
+  "minHubVersion": "1.3.0",
+  "entry": "./src/index.js",
+  "hidFilters": [
+    {
+      "vendorId": 7334,
+      "usagePage": 65456,
+      "usage": 1
+    },
+    {
+      "vendorId": 6127,
+      "usagePage": 65456,
+      "usage": 1
+    },
+    {
+      "vendorId": 11720,
+      "usagePage": 65456,
+      "usage": 1
+    },
+    {
+      "vendorId": 12625,
+      "usagePage": 65456,
+      "usage": 1
+    },
+    {
+      "vendorId": 12851,
+      "usagePage": 65456,
+      "usage": 1
+    },
+    {
+      "vendorId": 13002,
+      "usagePage": 65456,
+      "usage": 1
+    },
+    {
+      "vendorId": 14005,
+      "usagePage": 65456,
+      "usage": 1
+    },
+    {
+      "vendorId": 14108,
+      "usagePage": 65456,
+      "usage": 1
+    },
+    {
+      "vendorId": 14502,
+      "usagePage": 65456,
+      "usage": 1
+    },
+    {
+      "vendorId": 14574,
+      "usagePage": 65456,
+      "usage": 1
+    },
+    {
+      "vendorId": 14621,
+      "usagePage": 65456,
+      "usage": 1
+    },
+    {
+      "vendorId": 14707,
+      "usagePage": 65456,
+      "usage": 1
+    },
+    {
+      "vendorId": 14757,
+      "usagePage": 65456,
+      "usage": 1
+    },
+    {
+      "vendorId": 15522,
+      "usagePage": 65456,
+      "usage": 1
+    },
+    {
+      "vendorId": 31080,
+      "usagePage": 65456,
+      "usage": 1
+    },
+    {
+      "vendorId": 6790,
+      "usagePage": 65456,
+      "usage": 1
+    },
+    {
+      "vendorId": 14342,
+      "usagePage": 65456,
+      "usage": 1
+    },
+    {
+      "vendorId": 12771,
+      "usagePage": 65456,
+      "usage": 1
+    }
+  ],
+  "companionFilters": [],
+  "provides": [
+    "cap:rgb.live-frame@1",
+    "cap:profile.slot@1"
+  ],
+  "permissions": [
+    "webhid",
+    "storage",
+    "notify"
+  ],
+  "author": "OpenFlux Hub Core",
+  "license": "MIT",
+  "description": "OpenFlux SDK v1 flagship device extension (1st package) for SparkLink PlayJoy magnetic-axis keyboards."
+}
